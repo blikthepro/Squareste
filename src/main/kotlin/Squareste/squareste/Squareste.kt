@@ -16,7 +16,7 @@ import thedarkcolour.kotlinforforge.neoforge.forge.runForDist
 
 /**
  * Main mod class.
- *
+ * help me
  * An example for blocks is in the `blocks` package of this mod.
  */
 @Mod(Squareste.ID)
