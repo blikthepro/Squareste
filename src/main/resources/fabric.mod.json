@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "squareste",
+  "version": "${version}",
+  "name": "squareste",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/squareste/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "wawa.squareste.client.SquaresteDataGenerator"
+    ],
+    "client": [
+      "wawa.squareste.client.SquaresteClient"
+    ],
+    "main": [
+      "wawa.squareste.Squareste"
+    ]
+  },
+  "mixins": [
+    "squareste.mixins.json",
+    {
+      "config": "squareste.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
